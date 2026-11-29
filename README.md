@@ -117,4 +117,4 @@ Khi Hub thay đổi, cần cập nhật skill cục bộ hoặc tạo lại tài
 - docs/ — hướng dẫn, tài liệu tham chiếu và trang GitHub Pages.
 - releases/chatgpt/ — tài liệu tham chiếu Markdown và ZIP phân phối cho ChatGPT Projects.
 
-This repository license governs Hub materials only. Third-party components, libraries, assets, and other materials remain subject to their respective licenses.
+This repository license governs Hub materials only. Third-party components, libraries, assets, and other materials remain subject to their respective licenses. See [third-party materials and provenance](docs/THIRD_PARTY_MATERIALS.md) and [contribution rules](CONTRIBUTING.md).
