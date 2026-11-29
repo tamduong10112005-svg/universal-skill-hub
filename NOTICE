@@ -5,3 +5,5 @@ License text: https://polyformproject.org/licenses/noncommercial/1.0.0/
 SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
 Third-party components and dependencies remain subject to their respective licenses. This notice does not relicense third-party materials.
+
+Third-party materials and provenance policy: docs/THIRD_PARTY_MATERIALS.md.
