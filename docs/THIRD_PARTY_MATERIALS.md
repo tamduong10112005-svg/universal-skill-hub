@@ -1,27 +1,28 @@
 # Third-party materials and provenance
 
-The Universal Skill Hub repository's original skills, scripts, manifests, documentation and tests are licensed under PolyForm Noncommercial License 1.0.0, subject to the scope and exclusions in [LICENSE](../LICENSE).
+The original skills, scripts, manifests, documentation and tests in this repository are offered under PolyForm Noncommercial License 1.0.0, subject to the scope and exclusions in [LICENSE](../LICENSE).
 
-## Important scope distinction
+## Scope distinction
 
-- The PolyForm license applies to original project materials owned by the project copyright holder.
+- PolyForm applies only to original project materials for which the project copyright holder has the necessary rights.
 - Product names, trademarks, external links, platform documentation, referenced standards, third-party code and externally sourced content are not automatically relicensed.
-- The Hub references OpenAI/Codex/ChatGPT interfaces and documentation. Those references do not imply ownership, endorsement, or relicensing of OpenAI products or documentation.
-- Each contributor remains responsible for having the right to contribute submitted material.
+- References to OpenAI, Codex, ChatGPT, other products or vendor documentation do not imply ownership, endorsement, or relicensing of those products or documentation.
+- Contributors must have the right to submit their contributions. See the repository [CONTRIBUTING.md](../CONTRIBUTING.md).
 
-## First-pass repository inspection
+## Repository inspection
 
-The current repository tree includes skills, PowerShell scripts, JSON manifests, Markdown/HTML/CSS/JavaScript documentation and a generated ChatGPT reference ZIP. No conventional application package dependency manifest was found in the repository root during this review.
+The inspected tree contains skills, PowerShell scripts, JSON manifests, Markdown/HTML/CSS/JavaScript documentation, tests and a generated ChatGPT reference ZIP. No conventional application package dependency manifest was found in the inspected root tree.
 
-The tree review alone cannot prove that every paragraph, code example, icon, logo, font, embedded binary or generated artifact is original. Those items need provenance review if copied from outside sources.
+The file tree alone cannot establish the provenance of all wording, examples, snippets, icons, logos, fonts, binaries or generated artifacts. This review did not establish that every item is original. Items copied or adapted from external sources must be identified and have their license and attribution requirements recorded before redistribution.
 
-## Required maintenance
+## Required register for new external materials
 
-For each newly introduced external component or copied material, record:
-1. Component/material and exact version or source location.
-2. Copyright holder/author where known.
-3. Exact license identifier and link or license text.
+For each external component or copied/adapted material, record:
+
+1. Name and exact version or source URL.
+2. Author/copyright holder, where known.
+3. License identifier and a link or copy of the required license text.
 4. Required attribution, notice, source-offer or redistribution obligations.
-5. The files/releases in which it is included.
+5. Repository paths and release artifacts containing the material.
 
 Do not apply the repository's PolyForm license to third-party materials. Preserve their original licenses and notices.
