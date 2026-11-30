@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f6">
+  <meta name="description" content="Cài Universal Skill Hub cho Codex hoặc dùng bộ kỹ năng trong ChatGPT Projects.">
+  <title>Universal Skill Hub — Cài đặt</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Universal Skill Hub, trang chủ"><span class="brand-mark">U</span><span>Universal Skill Hub</span></a>
+    <a class="top-link" href="https://github.com/tamduong10112005-svg/universal-skill-hub">Mã nguồn trên GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> PHIÊN BẢN 2.0.0 <span class="eyebrow-sep">·</span> 36 SKILL</div>
+      <h1>Một bộ kỹ năng.<br><span class="muted">Hai cách sử dụng.</span></h1>
+      <p class="hero-copy">Chọn nền tảng bạn đang dùng. Codex có thể cài tự động sau khi bạn chạy bộ cài; ChatGPT Projects cần bạn tải tệp hướng dẫn lên Project.</p>
+      <a class="text-link" href="#platforms">Chọn nền tảng <span aria-hidden="true">↓</span></a>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">U</div><span class="orbit-tag tag-one">CODEX</span><span class="orbit-tag tag-two">CHATGPT</span><span class="orbit-tag tag-three">36 SKILLS</span></div>
+    </section>
+
+    <section class="platforms" id="platforms" aria-labelledby="choose-title">
+      <div class="section-heading"><div><p class="eyebrow">BẮT ĐẦU</p><h2 id="choose-title">Bạn muốn cài ở đâu?</h2></div><p class="section-note">Chỉ mất vài phút để thiết lập.</p></div>
+      <div class="cards">
+        <article class="card codex-card">
+          <div class="card-top"><div class="product-icon codex-icon" aria-hidden="true">C</div><span class="badge">TỰ ĐỘNG CÀI</span></div>
+          <h3>Codex trên máy tính</h3>
+          <p class="card-copy">Bộ cài tải Hub, sao lưu skill hiện có, rồi cài 36 skill vào thư mục Codex. Bạn cần xác nhận chạy bộ cài một lần.</p>
+          <ol class="steps"><li><span>1</span>Tải bộ cài PowerShell</li><li><span>2</span>Mở PowerShell và chạy lệnh</li><li><span>3</span>Khởi động lại Codex</li></ol>
+          <a class="button button-primary" href="install-codex.ps1" download="universal-skill-hub-install.ps1">Tải bộ cài Codex <span aria-hidden="true">↓</span></a>
+          <button class="command-toggle" type="button" aria-expanded="false" aria-controls="codex-command">Xem lệnh chạy bộ cài <span aria-hidden="true">＋</span></button>
+          <div class="command-panel" id="codex-command" hidden>
+            <p>Mở PowerShell tại thư mục Downloads, dán lệnh này và nhấn Enter:</p>
+            <div class="command-box"><code>powershell -ExecutionPolicy Bypass -File "$HOME\Downloads\universal-skill-hub-install.ps1"</code><button class="copy-button" type="button" data-copy="powershell -ExecutionPolicy Bypass -File \"$HOME\Downloads\universal-skill-hub-install.ps1\"" aria-label="Sao chép lệnh">Sao chép</button></div>
+            <p class="fine-print">Bộ cài chỉ thêm skill của Hub, tạo bản sao lưu trước và dừng nếu phát hiện skill cùng tên có nội dung khác.</p>
+          </div>
+          <div class="card-foot"><span class="status-dot"></span> Windows · PowerShell 5+</div>
+        </article>
+
+        <article class="card chatgpt-card">
+          <div class="card-top"><div class="product-icon chatgpt-icon" aria-hidden="true"><span>✳</span></div><span class="badge manual-badge">THIẾT LẬP THỦ CÔNG</span></div>
+          <h3>ChatGPT Projects</h3>
+          <p class="card-copy">Tải tài liệu tham chiếu và thêm vào Project. ChatGPT không cho trang web bên ngoài tự tải tệp lên Project của bạn.</p>
+          <ol class="steps"><li><span>1</span>Tạo hoặc mở một Project</li><li><span>2</span>Thêm hướng dẫn vào Project</li><li><span>3</span>Tải tài liệu tham chiếu lên</li></ol>
+          <a class="button button-secondary" href="https://raw.githubusercontent.com/tamduong10112005-svg/universal-skill-hub/main/releases/chatgpt/universal-skill-hub-chatgpt-reference.md" download>Tải tài liệu ChatGPT <span aria-hidden="true">↓</span></a>
+          <a class="secondary-link" href="https://github.com/tamduong10112005-svg/universal-skill-hub/blob/main/integrations/chatgpt/QUICK_START.md">Xem hướng dẫn từng bước <span aria-hidden="true">↗</span></a>
+          <div class="card-foot"><span class="status-dot"></span> ChatGPT · Cần tải lên Project</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="included">
+      <div class="included-number">36</div><div><p class="eyebrow">TRONG BỘ HUB</p><h2>Kỹ năng chuyên sâu, chọn đúng khi cần</h2><p>Engineering · Software · Business · Finance · Research · Operations</p></div><a href="https://github.com/tamduong10112005-svg/universal-skill-hub/tree/main/skills" class="text-link">Khám phá 36 skill <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">U</span><span>Universal Skill Hub</span></a><p>PolyForm Noncommercial License 1.0.0 <span>·</span> © 2026 Dương Thành Tâm</p><a href="https://github.com/tamduong10112005-svg/universal-skill-hub/blob/main/LICENSE">Xem giấy phép <span aria-hidden="true">↗</span></a></footer>
+</body>
+</html>
