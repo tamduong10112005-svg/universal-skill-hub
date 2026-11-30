@@ -1,8 +1,17 @@
-# Quick start
-1. Create a ChatGPT Project and choose its privacy settings.
-2. Paste `PROJECT_INSTRUCTIONS.md` into Project instructions.
-3. Upload `releases/chatgpt/universal-skill-hub-chatgpt-reference.md` as the knowledge source. The `.zip` is the complete distribution/archive bundle; upload the Markdown file to the Project because OpenAI lists Markdown among supported text formats and ChatGPT Go Projects allow up to 25 files. Keep the instruction field separate.
-4. Ask a task-specific question. The Project uses the catalog to select relevant expertise and asks for essential missing information.
-5. When the Hub changes, rerun `scripts/export-chatgpt.ps1` and manually replace the uploaded Markdown file. Private GitHub is not synchronized automatically.
+# Use the Hub in ChatGPT Projects
+
+ChatGPT Projects has separate places for instructions and source files. They serve different purposes:
+
+- **Custom Instructions** set your preferred response style across ChatGPT chats. Add the Hub's concise style rules there if you want them to apply outside this Project too.
+- **Project instructions** tell ChatGPT how to work in this Project: select the smallest relevant Hub skill and consult only that section of the source library.
+- **Sources** provide the catalog and full skill/reference text. Uploading a source does not install native Agent Skills or by itself make ChatGPT follow every skill.
+
+## Setup
+
+1. Create or open a ChatGPT Project and choose its privacy settings.
+2. Paste `PROJECT_INSTRUCTIONS.md` into the Project instructions field.
+3. Upload `releases/chatgpt/universal-skill-hub-chatgpt-reference.md` as a Project source. Keep instructions in the instruction field. The `.zip` is the complete distribution/archive bundle; the Markdown file is the source intended for Project use.
+4. Try a task-specific request, or ask: “Use the Hub catalog to select the smallest relevant skill for this task. Tell me which skill you selected, then help with the task.”
+5. When the Hub changes, rerun `scripts/export-chatgpt.ps1` and replace the uploaded Markdown source with the newly generated file. GitHub does not synchronize Project sources automatically.
 
 See [supported file formats and upload limits](https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt) and [Projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt).

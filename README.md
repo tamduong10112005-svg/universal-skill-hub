@@ -93,7 +93,7 @@ Có thể cài trực tiếp từ bản repo đã tải bằng pwsh -File script
 
 ### ChatGPT Projects
 
-Tạo/mở Project, thêm nội dung từ integrations/chatgpt/PROJECT_INSTRUCTIONS.md vào Project instructions, sau đó tải [tài liệu tham chiếu ChatGPT](releases/chatgpt/universal-skill-hub-chatgpt-reference.md) lên Project. Website không thể tự tải tệp lên Project thay người dùng. Xem [hướng dẫn bắt đầu](integrations/chatgpt/QUICK_START.md).
+Tạo/mở Project, dán [hướng dẫn Project](integrations/chatgpt/PROJECT_INSTRUCTIONS.md) vào trường Project instructions, sau đó tải [thư viện tham chiếu ChatGPT](releases/chatgpt/universal-skill-hub-chatgpt-reference.md) lên Sources. Hướng dẫn yêu cầu ChatGPT chọn skill liên quan; tệp nguồn là thư viện để tra cứu, không tự cài Agent Skills hoặc buộc ChatGPT dùng toàn bộ skill. Đặt phong cách muốn dùng ở mọi cuộc trò chuyện trong Custom Instructions của tài khoản; Project Instructions chỉ áp dụng trong Project. Xem [hướng dẫn bắt đầu](integrations/chatgpt/QUICK_START.md).
 
 Khi Hub thay đổi, cần cập nhật skill cục bộ hoặc tạo lại tài liệu ChatGPT bằng scripts/export-chatgpt.ps1; tệp trong Project không tự đồng bộ với GitHub.
 
