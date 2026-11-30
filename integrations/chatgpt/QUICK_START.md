@@ -6,6 +6,8 @@ ChatGPT Projects has separate places for instructions and source files. They ser
 - **Project instructions** tell ChatGPT how to work in this Project: select the smallest relevant Hub skill and consult only that section of the source library.
 - **Sources** provide the catalog and full skill/reference text. Uploading a source does not install native Agent Skills or by itself make ChatGPT follow every skill.
 
+The reference includes `WORKING_RULES.md` in Vietnamese and English. These are the full rules; the short Project instructions direct ChatGPT to consult the relevant skill and apply them.
+
 ## Setup
 
 1. Create or open a ChatGPT Project and choose its privacy settings.
