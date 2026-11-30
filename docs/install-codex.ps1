@@ -13,7 +13,7 @@ try {
         throw 'The downloaded archive does not contain the Codex installer.'
     }
     $engine = (Get-Process -Id $PID).Path
-    & $engine -NoProfile -ExecutionPolicy Bypass -File (Join-Path $hubRoot.FullName 'scripts/install-codex.ps1') -Confirm:$false
+    & $engine -NoProfile -ExecutionPolicy Bypass -File (Join-Path $hubRoot.FullName 'scripts/install-codex.ps1')
     if ($LASTEXITCODE -ne 0) { throw 'The Codex installation returned an error.' }
     Write-Host ''
     Write-Host 'Installation finished. Restart Codex to reload the skills.' -ForegroundColor Green
