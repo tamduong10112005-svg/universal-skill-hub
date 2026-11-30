@@ -87,7 +87,7 @@ Hub hướng dẫn cách chọn skill và cấu trúc công việc, đồng th�
    powershell -ExecutionPolicy Bypass -File "$HOME\Downloads\universal-skill-hub-install.ps1"
    ~~~
 
-3. Bộ cài tải Hub, tạo bản sao lưu, cài skill vào thư mục skills Codex và dừng nếu có skill cùng tên nhưng nội dung khác. Khởi động lại Codex sau khi cài.
+3. Bộ cài tải Hub và lưu bản sao lưu trong thư mục `.codex/backups`. Nếu phát hiện skill cùng tên nhưng nội dung khác, nó hiển thị danh sách và chờ bạn gõ `REPLACE`; chỉ các thư mục skill trùng tên đó mới được thay thế. Nhấn Enter để hủy và giữ nguyên skill hiện có. Khởi động lại Codex sau khi cài.
 
 Có thể cài trực tiếp từ bản repo đã tải bằng pwsh -File scripts/install-codex.ps1. Xem [hướng dẫn Codex](docs/CODEX_SETUP.md) và [các script quản lý](scripts/).
 
