@@ -11,4 +11,3 @@ Static Vietnamese setup page for the Hub. It is designed for GitHub Pages and ca
 ## GitHub Pages
 
 In the repository settings, choose **Pages → Deploy from a branch**, select `main` and `/docs`, then save. GitHub Pages availability and visibility depend on the repository owner's GitHub plan and privacy settings.
-
