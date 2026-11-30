@@ -1,0 +1,245 @@
+[
+  {
+    "request": "Flutter screen state management",
+    "expected_skill": "flutter-developer",
+    "reasoning_level": "standard",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Debug Flutter layout overflow",
+    "expected_skill": "flutter-developer",
+    "reasoning_level": "standard",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Build Android AAB signed for release",
+    "expected_skill": "mobile-release-engineer",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "How to release iOS without a Mac",
+    "expected_skill": "mobile-release-engineer",
+    "reasoning_level": "standard",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Python OCR batch tool",
+    "expected_skill": "python-developer",
+    "reasoning_level": "standard",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Design PostgreSQL order schema",
+    "expected_skill": "database-engineer",
+    "reasoning_level": "deep",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Integrate REST API with OAuth",
+    "expected_skill": "api-developer",
+    "reasoning_level": "deep",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Review code diff for auth bug",
+    "expected_skill": "code-reviewer",
+    "reasoning_level": "deep",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Write PLC ladder sequence with no I/O map",
+    "expected_skill": "plc-automation-engineer",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Calculate electrical load with no voltage data",
+    "expected_skill": "electrical-power-engineer",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Size cable with installation details",
+    "expected_skill": "electrical-power-engineer",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Short circuit study missing source impedance",
+    "expected_skill": "electrical-power-engineer",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Coordinate overcurrent relay settings",
+    "expected_skill": "power-protection-engineer",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "AutoCAD layer plotting workflow",
+    "expected_skill": "autocad-assistant",
+    "reasoning_level": "standard",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "BMS AHU sequence and interfaces",
+    "expected_skill": "bms-pccc-engineer",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Fire alarm cause effect review",
+    "expected_skill": "bms-pccc-engineer",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "ESP32 sensor MQTT telemetry",
+    "expected_skill": "embedded-iot-engineer",
+    "reasoning_level": "deep",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "SCADA historian and alarm design",
+    "expected_skill": "scada-engineer",
+    "reasoning_level": "deep",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Project WBS and risk register",
+    "expected_skill": "project-manager",
+    "reasoning_level": "standard",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Write equipment maintenance SOP",
+    "expected_skill": "technical-writer",
+    "reasoning_level": "standard",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Design research methodology",
+    "expected_skill": "research-assistant",
+    "reasoning_level": "deep",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Market entry strategy",
+    "expected_skill": "business-strategist",
+    "reasoning_level": "deep",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Analyze provided financial statements",
+    "expected_skill": "financial-analyst",
+    "reasoning_level": "deep",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Current Vietnam VAT eligibility",
+    "expected_skill": "tax-compliance-vn",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Build integrated financial model",
+    "expected_skill": "financial-modeler",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Multi-discipline design routing",
+    "expected_skill": "engineering-orchestrator",
+    "reasoning_level": "deep",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  },
+  {
+    "request": "Startup runway and fundraising plan",
+    "expected_skill": "business-finance-orchestrator",
+    "reasoning_level": "critical",
+    "expected_checks": [
+      "avoid unsupported claims",
+      "surface essential missing inputs"
+    ]
+  }
+]

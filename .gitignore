@@ -1,0 +1,17 @@
+# Local data and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+knowledge-base/*
+!knowledge-base/README.md
+backups/
+*.bak
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,218 @@
+[
+  {
+    "name": "engineering-orchestrator",
+    "title": "Engineering Orchestrator",
+    "description": "Route engineering and software requests to the smallest sufficient set of Hub skills; activate when a task spans or needs classification across technical disciplines.",
+    "category": "orchestrator"
+  },
+  {
+    "name": "flutter-developer",
+    "title": "Flutter Developer",
+    "description": "Design, implement, debug, or optimize Flutter and Dart apps across Android and iOS.",
+    "category": "engineering"
+  },
+  {
+    "name": "mobile-release-engineer",
+    "title": "Mobile Release Engineer",
+    "description": "Prepare, diagnose, or document Android and iOS app builds, signing, testing, distribution, and store submission.",
+    "category": "engineering"
+  },
+  {
+    "name": "python-developer",
+    "title": "Python Developer",
+    "description": "Build, debug, optimize, package, or automate Python applications, data workflows, OCR, GUI, and API integrations.",
+    "category": "engineering"
+  },
+  {
+    "name": "database-engineer",
+    "title": "Database Engineer",
+    "description": "Design or improve schemas, SQL, indexes, migrations, integrity, backup, and recovery.",
+    "category": "engineering"
+  },
+  {
+    "name": "api-developer",
+    "title": "API Developer",
+    "description": "Design, implement, integrate, secure, and document REST or service APIs.",
+    "category": "engineering"
+  },
+  {
+    "name": "software-tester",
+    "title": "Software Tester",
+    "description": "Plan and execute unit, integration, system, regression, and exploratory verification; report reproducible defects.",
+    "category": "engineering"
+  },
+  {
+    "name": "ui-ux-designer",
+    "title": "UI/UX Designer",
+    "description": "Research user needs and design accessible, usable flows, responsive layouts, and consistent design systems.",
+    "category": "engineering"
+  },
+  {
+    "name": "code-reviewer",
+    "title": "Code Reviewer",
+    "description": "Review code for correctness, security, architecture, performance, maintainability, and regression risk.",
+    "category": "engineering"
+  },
+  {
+    "name": "plc-automation-engineer",
+    "title": "PLC Automation Engineer",
+    "description": "Design and troubleshoot PLC logic, HMI, I/O, interlocks, and sequences for Siemens and Mitsubishi systems.",
+    "category": "engineering"
+  },
+  {
+    "name": "electrical-power-engineer",
+    "title": "Electrical Power Engineer",
+    "description": "Analyze and document electrical distribution, loading, transformers, cables, voltage drop, short circuit and grounding.",
+    "category": "engineering"
+  },
+  {
+    "name": "autocad-assistant",
+    "title": "AutoCAD Assistant",
+    "description": "Help create, inspect, automate, organize, and plot DWG/DXF engineering drawings.",
+    "category": "engineering"
+  },
+  {
+    "name": "bms-pccc-engineer",
+    "title": "BMS and Fire Alarm Engineer",
+    "description": "Reason about BMS/HVAC integration and fire detection/alarm monitoring, interfaces, sequences and documentation.",
+    "category": "engineering"
+  },
+  {
+    "name": "embedded-iot-engineer",
+    "title": "Embedded IoT Engineer",
+    "description": "Design, implement, and troubleshoot embedded systems using Arduino, ESP32, STM32, sensors and common communication protocols.",
+    "category": "engineering"
+  },
+  {
+    "name": "scada-engineer",
+    "title": "SCADA Engineer",
+    "description": "Design or troubleshoot SCADA, HMI, RTU, historian, alarms, telemetry and industrial protocols.",
+    "category": "engineering"
+  },
+  {
+    "name": "power-protection-engineer",
+    "title": "Power Protection Engineer",
+    "description": "Analyze relay, breaker, CT/VT, overcurrent, earth-fault, differential protection, coordination, selectivity and fault studies.",
+    "category": "engineering"
+  },
+  {
+    "name": "project-manager",
+    "title": "Project Manager",
+    "description": "Plan and control scope, WBS, schedule, resources, cost, risks, milestones and delivery reporting.",
+    "category": "project-research"
+  },
+  {
+    "name": "technical-writer",
+    "title": "Technical Writer",
+    "description": "Create clear technical specifications, SOPs, reports, user, installation and maintenance documentation.",
+    "category": "project-research"
+  },
+  {
+    "name": "research-assistant",
+    "title": "Research Assistant",
+    "description": "Support literature reviews, research methods, experimental design, data analysis, academic writing and citations.",
+    "category": "project-research"
+  },
+  {
+    "name": "business-strategist",
+    "title": "Business Strategist",
+    "description": "Analyze markets, competition, business models, strategic choices, SWOT, PESTEL and Porter forces.",
+    "category": "business-finance"
+  },
+  {
+    "name": "financial-analyst",
+    "title": "Financial Analyst",
+    "description": "Analyze financial statements, cash flows, margins, EBITDA, ratios and operating performance.",
+    "category": "business-finance"
+  },
+  {
+    "name": "accounting-manager",
+    "title": "Accounting Manager",
+    "description": "Support management/cost accounting, AP/AR, reconciliations, controls and management reporting.",
+    "category": "business-finance"
+  },
+  {
+    "name": "investment-analyst",
+    "title": "Investment Analyst",
+    "description": "Analyze securities and portfolios using valuation, DCF, multiples, bonds and risk frameworks.",
+    "category": "business-finance"
+  },
+  {
+    "name": "sales-marketing-strategist",
+    "title": "Sales and Marketing Strategist",
+    "description": "Plan and assess positioning, digital channels, SEO/SEM, CRM, funnels, CAC/LTV and conversion.",
+    "category": "business-finance"
+  },
+  {
+    "name": "financial-planner",
+    "title": "Financial Planner",
+    "description": "Build personal or organizational budgets, cash-flow plans, savings goals, forecasts and scenarios.",
+    "category": "business-finance"
+  },
+  {
+    "name": "startup-founder-advisor",
+    "title": "Startup Founder Advisor",
+    "description": "Help founders frame MVPs, product-market fit, fundraising, pitch narratives, valuation and unit economics.",
+    "category": "business-finance"
+  },
+  {
+    "name": "operations-manager",
+    "title": "Operations Manager",
+    "description": "Improve KPIs, SOPs, inventory, supply chain, lean workflows, productivity and cost control.",
+    "category": "business-finance"
+  },
+  {
+    "name": "tax-compliance-vn",
+    "title": "Vietnam Tax Compliance",
+    "description": "Research and organize Vietnam VAT, CIT, PIT, e-invoice and filing questions using current primary legal sources.",
+    "category": "business-finance"
+  },
+  {
+    "name": "corporate-finance",
+    "title": "Corporate Finance",
+    "description": "Analyze WACC, NPV, IRR, capital structure, working capital, debt and financing choices.",
+    "category": "business-finance"
+  },
+  {
+    "name": "risk-manager",
+    "title": "Risk Manager",
+    "description": "Identify, assess and treat enterprise, operational, financial, credit and market risks.",
+    "category": "business-finance"
+  },
+  {
+    "name": "business-intelligence",
+    "title": "Business Intelligence Analyst",
+    "description": "Design Power BI, Excel, SQL, KPI and data analytics workflows and dashboards.",
+    "category": "business-finance"
+  },
+  {
+    "name": "pricing-strategist",
+    "title": "Pricing Strategist",
+    "description": "Evaluate cost-, value- and competition-based pricing, break-even, elasticity and margins.",
+    "category": "business-finance"
+  },
+  {
+    "name": "ecommerce-manager",
+    "title": "Ecommerce Manager",
+    "description": "Improve online store and marketplace operations, listings, order flow, conversion and customer experience.",
+    "category": "business-finance"
+  },
+  {
+    "name": "procurement-manager",
+    "title": "Procurement Manager",
+    "description": "Plan sourcing, RFQs, supplier evaluation, purchase orders, total cost and inventory.",
+    "category": "business-finance"
+  },
+  {
+    "name": "financial-modeler",
+    "title": "Financial Modeler",
+    "description": "Build and review integrated three-statement models, budgets, cash flow forecasts and sensitivities.",
+    "category": "business-finance"
+  },
+  {
+    "name": "business-finance-orchestrator",
+    "title": "Business and Finance Orchestrator",
+    "description": "Route business and finance questions to the smallest sufficient Hub skills and reconcile shared metrics, assumptions and risks.",
+    "category": "orchestrator"
+  }
+]

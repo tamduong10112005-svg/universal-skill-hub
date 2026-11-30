@@ -1,0 +1,46 @@
+{
+  "orchestrator": [
+    "engineering-orchestrator",
+    "business-finance-orchestrator"
+  ],
+  "engineering": [
+    "flutter-developer",
+    "mobile-release-engineer",
+    "python-developer",
+    "database-engineer",
+    "api-developer",
+    "software-tester",
+    "ui-ux-designer",
+    "code-reviewer",
+    "plc-automation-engineer",
+    "electrical-power-engineer",
+    "autocad-assistant",
+    "bms-pccc-engineer",
+    "embedded-iot-engineer",
+    "scada-engineer",
+    "power-protection-engineer"
+  ],
+  "project-research": [
+    "project-manager",
+    "technical-writer",
+    "research-assistant"
+  ],
+  "business-finance": [
+    "business-strategist",
+    "financial-analyst",
+    "accounting-manager",
+    "investment-analyst",
+    "sales-marketing-strategist",
+    "financial-planner",
+    "startup-founder-advisor",
+    "operations-manager",
+    "tax-compliance-vn",
+    "corporate-finance",
+    "risk-manager",
+    "business-intelligence",
+    "pricing-strategist",
+    "ecommerce-manager",
+    "procurement-manager",
+    "financial-modeler"
+  ]
+}

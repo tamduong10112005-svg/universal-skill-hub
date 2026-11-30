@@ -1,0 +1,16 @@
+{
+  "hub_version": "2.0.0",
+  "agent_skills_standard": {
+    "frontmatter": "name, description",
+    "status": "compatible format; validate against consuming host"
+  },
+  "codex": {
+    "installation": "Prefer current user-scope ~/.agents/skills documented by OpenAI; use an existing CODEX_HOME/skills legacy directory when it is the only discovered path",
+    "integration_tests": "36 skill directories copied and checked locally; UI discovery requires host reload and verification",
+    "reference": "https://developers.openai.com/api/reference/cli"
+  },
+  "chatgpt_projects": {
+    "mode": "manual instructions and file upload",
+    "automatic_private_github_sync": false
+  }
+}
