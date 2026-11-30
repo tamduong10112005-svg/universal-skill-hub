@@ -1,7 +1,8 @@
 [CmdletBinding(SupportsShouldProcess=$true)]
-param([string]$CodexHome,[string]$BackupDirectory,[bool]$ReplaceConflicts=$false)
+param([string]$CodexHome,[string]$BackupDirectory,[ValidateSet('true','false')][string]$ReplaceConflicts='false')
 $ErrorActionPreference='Stop'
 . (Join-Path $PSScriptRoot 'Common.ps1')
+$replaceConflictsEnabled=$ReplaceConflicts -ieq 'true'
 try {
     if($PSVersionTable.PSVersion.Major -lt 5){throw 'PowerShell 5 or later is required.'}
     $git=Get-Command git -ErrorAction SilentlyContinue
@@ -23,7 +24,7 @@ try {
     $conflictNames=@($conflicts|Select-Object -ExpandProperty Name)
     if($conflicts){
         Write-HubLog "Existing skill folders differ from this Hub: $($conflictNames -join ', ')" 'WARN'
-        if(-not $ReplaceConflicts){throw "No changes made. Review the backup, then rerun with -ReplaceConflicts `$true to replace only these Hub-named folders: $backup"}
+        if(-not $replaceConflictsEnabled){throw "No changes made. Review the backup, then rerun with -ReplaceConflicts true to replace only these Hub-named folders: $backup"}
         if(-not $WhatIfPreference){
             $answer=Read-Host "A backup was saved at '$backup'. Type REPLACE to replace only the listed Hub skill folders; press Enter to cancel"
             if($answer -cne 'REPLACE'){throw "Install canceled; existing skills were preserved. Backup: $backup"}
