@@ -1,5 +1,5 @@
 {
-  "hub_version": "2.0.0",
+  "hub_version": "2.1.0",
   "agent_skills_standard": {
     "frontmatter": "name, description",
     "status": "compatible format; validate against consuming host"
@@ -8,6 +8,10 @@
     "installation": "Prefer current user-scope ~/.agents/skills documented by OpenAI; use an existing CODEX_HOME/skills legacy directory when it is the only discovered path",
     "integration_tests": "36 skill directories copied and checked locally; UI discovery requires host reload and verification",
     "reference": "https://developers.openai.com/api/reference/cli"
+  },
+  "deepseek": {
+    "installation": "Copy skills/ into ~/.dsh/skills (Harness) or ~/.deepseek/skills (DeepSeek-TUI); reload the host and verify with /skills",
+    "integration_tests": "37 skill directories copied and checked locally; UI discovery requires host reload and verification"
   },
   "chatgpt_projects": {
     "mode": "manual instructions and file upload",

@@ -214,5 +214,11 @@
     "title": "Business and Finance Orchestrator",
     "description": "Route business and finance questions to the smallest sufficient Hub skills and reconcile shared metrics, assumptions and risks.",
     "category": "orchestrator"
+  },
+  {
+    "name": "tiet-kiem-token",
+    "title": "Token Saver",
+    "description": "Answer concisely in Vietnamese to save tokens: key points only, short explanations, and no unneeded tool calls.",
+    "category": "utility"
   }
 ]

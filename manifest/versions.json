@@ -1,5 +1,5 @@
 {
-  "hub": "2.0.0",
+  "hub": "2.1.0",
   "skills": {
     "engineering-orchestrator": "2.0.0",
     "flutter-developer": "2.0.0",
@@ -36,6 +36,7 @@
     "ecommerce-manager": "2.0.0",
     "procurement-manager": "2.0.0",
     "financial-modeler": "2.0.0",
-    "business-finance-orchestrator": "2.0.0"
+    "business-finance-orchestrator": "2.0.0",
+    "tiet-kiem-token": "2.1.0"
   }
 }

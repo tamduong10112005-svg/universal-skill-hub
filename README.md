@@ -14,9 +14,9 @@ You may use, study, test, modify, and distribute this software for noncommercial
 
 Third-party dependencies, libraries, assets, and other materials remain subject to their respective licenses. This project license does not relicense third-party materials.
 
-## Universal Skill Hub 2.0.0
+## Universal Skill Hub 2.1.0
 
-> **Universal Skill Hub** là bộ 36 Agent Skill giúp Codex và ChatGPT Projects hỗ trợ công việc theo từng chuyên môn. Hub chọn skill phù hợp theo yêu cầu, chỉ nạp tài liệu liên quan và hướng dẫn cách phân tích, tạo đầu ra, kiểm tra kết quả. Skill cung cấp phương pháp làm việc; dữ liệu và tài liệu của dự án vẫn do người dùng cung cấp.
+> **Universal Skill Hub** là bộ 37 Agent Skill giúp Codex, DeepSeek Harness và ChatGPT Projects hỗ trợ công việc theo từng chuyên môn. Hub chọn skill phù hợp theo yêu cầu, chỉ nạp tài liệu liên quan và hướng dẫn cách phân tích, tạo đầu ra, kiểm tra kết quả. Skill cung cấp phương pháp làm việc; dữ liệu và tài liệu của dự án vẫn do người dùng cung cấp.
 
 **Trang cài đặt:** [tamduong10112005-svg.github.io/universal-skill-hub](https://tamduong10112005-svg.github.io/universal-skill-hub/) · [Catalog đầy đủ](docs/SKILL_CATALOG.md)
 
@@ -72,7 +72,7 @@ Third-party dependencies, libraries, assets, and other materials remain subject 
 
 ## Hỗ trợ dùng chung
 
-Ngoài 36 skill, Hub có tài liệu tham chiếu dùng chọn lọc về an toàn kỹ thuật; kiến trúc phần mềm và rà soát thay đổi; kiểm thử; quy ước mô hình tài chính; phân tích quyết định; nghiên cứu và bằng chứng; tự động hóa; thuật ngữ; và ranh giới giữa skill với knowledge base.
+Ngoài 37 skill, Hub có tài liệu tham chiếu dùng chọn lọc về an toàn kỹ thuật; kiến trúc phần mềm và rà soát thay đổi; kiểm thử; quy ước mô hình tài chính; phân tích quyết định; nghiên cứu và bằng chứng; tự động hóa; thuật ngữ; và ranh giới giữa skill với knowledge base.
 
 Hub hướng dẫn cách chọn skill và cấu trúc công việc, đồng thời có kịch bản kiểm tra cấu trúc, tham chiếu, mẫu thông tin xác thực và định tuyến từ khóa. Các kiểm tra này không chứng minh độ đúng của mọi kết luận chuyên môn hoặc độ chính xác định tuyến của mô hình.
 
@@ -91,6 +91,12 @@ Hub hướng dẫn cách chọn skill và cấu trúc công việc, đồng th�
 
 Có thể cài trực tiếp từ bản repo đã tải bằng pwsh -File scripts/install-codex.ps1. Xem [hướng dẫn Codex](docs/CODEX_SETUP.md) và [các script quản lý](scripts/).
 
+### DeepSeek Harness
+
+1. Mở [trang cài đặt](https://tamduong10112005-svg.github.io/universal-skill-hub/) và tải Hub (file ZIP) hoặc chạy `git clone https://github.com/tamduong10112005-svg/universal-skill-hub.git`.
+2. Chép toàn bộ thư mục con trong `skills/` vào `~/.dsh/skills/` (Windows: `C:\Users\<tên-bạn>\.dsh\skills\`). Với DeepSeek-TUI, chép vào `~/.deepseek/skills/`.
+3. Chạy `npx @deepseek-ai/dsh web` để mở Harness, tải lại rồi gõ `/skills` để kiểm tra 37 skill; gọi skill bằng tên, ví dụ `/flutter-developer`. Xem [hướng dẫn DeepSeek](docs/DEEPSEEK_SETUP.md).
+
 ### ChatGPT Projects
 
 Tạo/mở Project, dán [hướng dẫn Project](integrations/chatgpt/PROJECT_INSTRUCTIONS.md) vào trường Project instructions, sau đó tải [thư viện tham chiếu ChatGPT](releases/chatgpt/universal-skill-hub-chatgpt-reference.md) lên Sources. Thư viện gồm quy tắc làm việc đầy đủ bằng tiếng Việt và tiếng Anh. Hướng dẫn yêu cầu ChatGPT đọc skill liên quan; Sources là tài liệu tra cứu, không tự cài Agent Skills. Xem [hướng dẫn bắt đầu](integrations/chatgpt/QUICK_START.md).
@@ -108,13 +114,14 @@ Khi Hub thay đổi, cần cập nhật skill cục bộ hoặc tạo lại tài
 
 ## Nội dung repository
 
-- skills/ — 36 skill chuyên môn và điều phối.
+- skills/ — 37 skill chuyên môn, điều phối và tiết kiệm token.
 - shared/ — tài liệu tham chiếu dùng chung, được nạp có chọn lọc.
-- integrations/ — hướng dẫn cho Codex và ChatGPT Projects.
+- integrations/ — hướng dẫn cho Codex, DeepSeek và ChatGPT Projects.
 - scripts/ — cài đặt, cập nhật, gỡ cài, đồng bộ, sao lưu/khôi phục, xuất tài liệu ChatGPT và kiểm tra.
 - manifest/ — catalog, nhóm, phiên bản và metadata tương thích.
 - tests/ — kiểm tra cấu trúc, tham chiếu, bảo mật theo mẫu và định tuyến.
 - docs/ — hướng dẫn, tài liệu tham chiếu và trang GitHub Pages.
 - releases/chatgpt/ — tài liệu tham chiếu Markdown và ZIP phân phối cho ChatGPT Projects.
+- releases/deepseek/ — ghi chú tải Hub cho DeepSeek Harness và DeepSeek-TUI.
 
 This repository license governs Hub materials only. Third-party components, libraries, assets, and other materials remain subject to their respective licenses. See [third-party materials and provenance](docs/THIRD_PARTY_MATERIALS.md) and [contribution rules](CONTRIBUTING.md).

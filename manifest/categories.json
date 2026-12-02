@@ -42,5 +42,8 @@
     "ecommerce-manager",
     "procurement-manager",
     "financial-modeler"
+  ],
+  "utility": [
+    "tiet-kiem-token"
   ]
 }

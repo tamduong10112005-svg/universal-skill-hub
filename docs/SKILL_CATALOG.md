@@ -36,3 +36,4 @@
 - `procurement-manager` — Plan sourcing, RFQs, supplier evaluation, purchase orders, total cost and inventory.
 - `financial-modeler` — Build and review integrated three-statement models, budgets, cash flow forecasts and sensitivities.
 - `business-finance-orchestrator` — Route business and finance questions to the smallest sufficient Hub skills and reconcile shared metrics, assumptions and risks.
+- `tiet-kiem-token` — Answer concisely in Vietnamese to save tokens: key points only, short explanations, and no unneeded tool calls.
