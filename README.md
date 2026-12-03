@@ -106,6 +106,7 @@ Khi Hub thay đổi, cần cập nhật skill cục bộ hoặc tạo lại tài
 ## Cách Hub xử lý yêu cầu và giới hạn
 
 - Chọn skill tối thiểu phù hợp, nạp tham chiếu theo nhu cầu thay vì nạp cả catalog.
+- Làm việc nhanh (leanrea): định tuyến trước, gộp thăm dò vào một lần gọi, cắt lát file lớn thay vì đọc nguyên, làm trên bản copy, đánh dấu bằng chứng đã thấy/suy ra/chưa biết; nhắm 2–4 lần gọi công cụ cho một việc.
 - Phân biệt dữ kiện người dùng cung cấp, dữ kiện đã kiểm chứng, giả định và dự báo; nêu phương pháp và giới hạn.
 - Với việc phức tạp hoặc có tác động lớn, xem xét giả định, phụ thuộc, trường hợp biên và rủi ro; kiểm tra kết quả quan trọng.
 - Nếu thiếu dữ kiện có thể làm thay đổi kết luận an toàn, đúng đắn hoặc chi phí đáng kể, hỏi phần còn thiếu trước khi kết luận phần phụ thuộc.
