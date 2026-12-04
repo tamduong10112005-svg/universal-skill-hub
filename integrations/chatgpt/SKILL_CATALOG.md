@@ -11,6 +11,8 @@
 | `software-tester` | Plan and execute unit, integration, system, regression, and exploratory verification; report reproducible defects. |
 | `ui-ux-designer` | Research user needs and design accessible, usable flows, responsive layouts, and consistent design systems. |
 | `code-reviewer` | Review code for correctness, security, architecture, performance, maintainability, and regression risk. |
+| `graphify` | Build and query a codebase knowledge graph with Graphify instead of reading or grepping all files, for codebases over 5,000 lines of code or 50 source files. |
+| `cli-hub-meta-skill` | Discover agent-native CLIs for professional software (CLI-Hub); find and install the right CLI for a task instead of driving a GUI. |
 | `plc-automation-engineer` | Design and troubleshoot PLC logic, HMI, I/O, interlocks, and sequences for Siemens and Mitsubishi systems. |
 | `electrical-power-engineer` | Analyze and document electrical distribution, loading, transformers, cables, voltage drop, short circuit and grounding. |
 | `autocad-assistant` | Help create, inspect, automate, organize, and plot DWG/DXF engineering drawings. |
@@ -38,3 +40,4 @@
 | `procurement-manager` | Plan sourcing, RFQs, supplier evaluation, purchase orders, total cost and inventory. |
 | `financial-modeler` | Build and review integrated three-statement models, budgets, cash flow forecasts and sensitivities. |
 | `business-finance-orchestrator` | Route business and finance questions to the smallest sufficient Hub skills and reconcile shared metrics, assumptions and risks. |
+| `tiet-kiem-token` | Answer concisely in Vietnamese to save tokens: key points only, short explanations, and no unneeded tool calls. |

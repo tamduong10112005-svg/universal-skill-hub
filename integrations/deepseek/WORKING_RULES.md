@@ -1,4 +1,4 @@
-# Working Rules (trich tu Universal Skill Hub 2.0.0)
+# Working Rules (trich tu Universal Skill Hub 2.1.0)
 
 # Universal Skill Hub — Working Rules
 

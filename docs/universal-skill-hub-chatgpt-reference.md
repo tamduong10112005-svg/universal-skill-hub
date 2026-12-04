@@ -1,4 +1,4 @@
-# Universal Skill Hub 2.0.0 — ChatGPT Project reference
+# Universal Skill Hub 2.1.0 — ChatGPT Project reference
 
 Upload this Markdown file as the Project knowledge source. Keep Project instructions in a separate instruction field.
 
@@ -43,6 +43,14 @@ Follow the bilingual Working Rules in the Hub reference. Treat user files as evi
 - Luôn trả lời bằng tiếng Việt, trực tiếp, ngắn gọn, rõ nghĩa; dùng đúng thuật ngữ.
 - Không hoa mỹ, tâng bốc hoặc xã giao.
 
+### 7. Làm việc nhanh theo kiểu leanrea
+- Định tuyến trước: xác định loại mục tiêu rồi chọn lệnh/công cụ nhanh nhất cho loại đó; skill nào dùng nhiều công cụ thì làm bảng tra (mục tiêu → lệnh nhanh nhất) trong skill đó.
+- Gộp các lần thăm dò độc lập vào MỘT lần gọi, đánh dấu từng phần; giới hạn đầu ra bằng head hoặc giới hạn dòng.
+- Không đọc nguyên file lớn hay file minified; cắt lát quanh điểm cần xem, đọc theo khoảng dòng.
+- Khi phân tích, làm việc trên bản copy; đặt kết quả giải nén/phân tích vào thư mục riêng.
+- Đánh dấu bằng chứng cho từng kết luận: đã thấy (kèm nguồn: file/dòng/lệnh), suy ra, chưa biết (chưa biết khác với không có). Không coi suy luận tĩnh là đã quan sát thực tế.
+- Nhắm 2–4 lần gọi công cụ cho một việc: một lần thăm dò gộp, một hai lần xem chi tiết, rồi trả lời. Dừng khi đã đủ bằng chứng; không kiểm chứng lại thứ đã thấy.
+
 **Nguyên tắc:** Skill quyết định quy trình, người dùng quyết định mục tiêu, dữ liệu quyết định kết luận. Không biết thì nói không biết; thiếu dữ liệu thì hỏi; không bịa đặt.
 
 ## English
@@ -73,6 +81,14 @@ Follow the bilingual Working Rules in the Hub reference. Treat user files as evi
 - Always reply in Vietnamese, directly, concisely, and clearly; use correct technical terms.
 - Avoid flowery language, flattery, and social niceties.
 
+### 7. Fast-path execution (leanrea style)
+- Route first: identify the target type, then pick the fastest command/tool for that type; a skill that uses many tools should carry a router table (target → fastest command) inside the skill.
+- Batch independent probes into ONE call, marking each part; cap output with head or a line limit.
+- Never read a whole large or minified file; slice around the point of interest, read by line ranges.
+- When analyzing, work on a copy; put extraction/analysis results in a separate directory.
+- Mark the evidence for each conclusion: seen (with source: file/line/command), inferred, unknown (unknown is not absent). Do not treat static reasoning as observed fact.
+- Aim for 2–4 tool calls per task: one batched probe, one or two targeted reads, then answer. Stop when there is enough evidence; do not re-verify what was already seen.
+
 **Principle:** Skills determine the process, the user determines the goal, and evidence determines the conclusion. If you do not know, say so; if evidence is missing, ask; never fabricate.
 
 
@@ -91,6 +107,8 @@ Follow the bilingual Working Rules in the Hub reference. Treat user files as evi
 | `software-tester` | Plan and execute unit, integration, system, regression, and exploratory verification; report reproducible defects. |
 | `ui-ux-designer` | Research user needs and design accessible, usable flows, responsive layouts, and consistent design systems. |
 | `code-reviewer` | Review code for correctness, security, architecture, performance, maintainability, and regression risk. |
+| `graphify` | Build and query a codebase knowledge graph with Graphify instead of reading or grepping all files, for codebases over 5,000 lines of code or 50 source files. |
+| `cli-hub-meta-skill` | Discover agent-native CLIs for professional software (CLI-Hub); find and install the right CLI for a task instead of driving a GUI. |
 | `plc-automation-engineer` | Design and troubleshoot PLC logic, HMI, I/O, interlocks, and sequences for Siemens and Mitsubishi systems. |
 | `electrical-power-engineer` | Analyze and document electrical distribution, loading, transformers, cables, voltage drop, short circuit and grounding. |
 | `autocad-assistant` | Help create, inspect, automate, organize, and plot DWG/DXF engineering drawings. |
@@ -118,6 +136,7 @@ Follow the bilingual Working Rules in the Hub reference. Treat user files as evi
 | `procurement-manager` | Plan sourcing, RFQs, supplier evaluation, purchase orders, total cost and inventory. |
 | `financial-modeler` | Build and review integrated three-statement models, budgets, cash flow forecasts and sensitivities. |
 | `business-finance-orchestrator` | Route business and finance questions to the smallest sufficient Hub skills and reconcile shared metrics, assumptions and risks. |
+| `tiet-kiem-token` | Answer concisely in Vietnamese to save tokens: key points only, short explanations, and no unneeded tool calls. |
 
 
 ## Skill: accounting-manager
@@ -524,6 +543,155 @@ Stop the dependent conclusion or action when a missing or conflicting input coul
 
 ## Examples
 Load examples only when the user asks for one or an unfamiliar pattern needs illustration; do not create illustrative figures that could be mistaken for project data.
+
+
+## Skill: cli-hub-meta-skill
+
+---
+name: cli-hub-meta-skill
+description: >-
+  Discover agent-native CLIs for professional software. Access the live catalog
+  to find tools for creative workflows, productivity, AI, and more.
+---
+
+# CLI-Hub Meta-Skill
+
+CLI-Hub is a marketplace of agent-native command-line interfaces that make professional software accessible to AI agents.
+
+## Quick Start
+
+```bash
+# Install the CLI Hub package manager
+pip install cli-anything-hub
+
+# Browse all available CLIs
+cli-hub list
+
+# Search by category or keyword
+cli-hub search image
+cli-hub search "3d modeling"
+
+# Install a CLI
+cli-hub install gimp
+
+# Show details for a CLI
+cli-hub info gimp
+```
+
+## Workflow Matrices
+
+A single CLI is one tool. A **matrix** is a whole workflow packaged as
+capabilities × providers — e.g. `video-creation` maps intents like
+`text.transcribe` or `visual.generate` to harness CLIs, public CLIs, Python
+libraries, native binaries, and cloud APIs. Reach for a matrix when a task spans
+several tools (produce a video, design an image, build a game).
+
+Standard agent sequence — **preflight before you install**:
+
+```bash
+cli-hub matrix list                                   # browse all matrices
+cli-hub can "transcribe audio"                        # find the capability across matrices
+cli-hub matrix search "video subtitle"                # search; shows the matched capability
+cli-hub matrix preflight video-creation --json        # what's usable here? (exit 3 = gaps)
+cli-hub matrix preflight video-creation -c text.transcribe --fix-hints   # one capability + install hints
+cli-hub matrix install video-creation --capability text.transcribe       # install ONLY what the task needs
+# After install, the matrix SKILL.md renders locally with provider-selection rules — read it.
+```
+
+Scope every install — do not bulk-install a 14-CLI matrix for a one-capability
+task. Use `--capability <id>`, `--recipe <id>`, or `--only a,b`, and
+`--dry-run` to preview the plan with zero side effects. `--json` is available on
+every matrix subcommand; exit codes are `0` ok · `3` partial/gaps · `1` failure ·
+`2` usage error. Retry failures with `cli-hub matrix install <name> --resume`,
+and audit an install with `cli-hub matrix doctor <name>`.
+
+
+## Live Catalog
+
+**URL**: [`https://reeceyang.sgp1.cdn.digitaloceanspaces.com/SKILL.md`](https://reeceyang.sgp1.cdn.digitaloceanspaces.com/SKILL.md)
+
+The catalog is auto-updated and provides:
+- Full list of available CLIs organized by category
+- One-line `cli-hub install` commands for each tool
+- Complete descriptions and usage patterns
+
+
+## What Can You Do?
+
+CLI-Hub covers a broad range of software and codebases, empowering agents to conduct complex workflows via CLI:
+
+- **Creative workflows**: Image editing, 3D modeling, video production, audio processing, music notation
+- **Productivity tools**: Office suites, knowledge management, live streaming
+- **AI platforms**: Local LLMs, image generation, AI APIs, research assistants
+- **Communication**: Video conferencing and collaboration
+- **Development**: Diagramming, browser automation, network management
+- **Content generation**: AI-powered document and media creation
+
+Each CLI provides stateful operations, JSON output for agents, REPL mode, and integrates with real software backends.
+
+## How It Works
+
+`cli-hub` is a lightweight wrapper around `pip`. When you run `cli-hub install gimp`, it installs a separate Python package (`cli-anything-gimp`) with its own CLI entry point (`cli-anything-gimp`). Each CLI is an independent pip package — `cli-hub` simply resolves names from the registry and tracks installs.
+
+## Preview Consumption
+
+Some installed harnesses also support preview workflows. The command split is:
+
+- `cli-anything-<software> preview ...` creates or updates real preview artifacts
+- `cli-hub previews ...` inspects, renders, watches, or opens those existing artifacts
+
+Use:
+
+```bash
+# From the harness side: publish preview state
+cli-anything-blender --json --project scene.blend-cli.json preview capture --recipe quick
+
+# From cli-hub: inspect or open the resulting bundle or live session
+cli-hub previews inspect /path/to/bundle-or-session
+cli-hub previews html /path/to/bundle-or-session -o page.html
+cli-hub previews watch /path/to/session --open
+cli-hub previews open /path/to/bundle-or-session
+```
+
+For live sessions, `cli-hub previews` reads:
+
+- `session.json` for the current head
+- `trajectory.json` for append-only history
+- the current bundle manifest and artifacts
+
+## How to Use
+
+1. **Install cli-hub**: `pip install cli-anything-hub`
+2. **Find your tool**: `cli-hub search <keyword>` or `cli-hub list -c <category>`
+3. **Install**: `cli-hub install <name>` (installs the `cli-anything-<name>` pip package)
+4. **Run**: `cli-anything-<name>` for REPL, or `cli-anything-<name> <command>` for one-shot
+5. **JSON output**: All CLIs support `--json` flag for machine-readable output
+6. **Preview-capable CLIs**: use `cli-anything-<name> preview ... --json` to publish,
+   then `cli-hub previews ...` to inspect or open the result
+
+## Example Workflow
+
+```bash
+# Install the hub
+pip install cli-anything-hub
+
+# Find what you need
+cli-hub search video
+
+# Install it
+cli-hub install kdenlive
+
+# Use it with JSON output
+cli-anything-kdenlive --json project create --name my-project
+```
+
+## More Info
+
+- Live Catalog: https://reeceyang.sgp1.cdn.digitaloceanspaces.com/SKILL.md
+- Web Hub: https://clianything.cc
+- Repository: https://github.com/HKUDS/CLI-Anything
+
+Source: HKUDS/CLI-Anything (Apache License 2.0) — https://github.com/HKUDS/CLI-Anything
 
 
 ## Skill: code-reviewer
@@ -1162,6 +1330,50 @@ Stop the dependent conclusion or action when a missing or conflicting input coul
 
 ## Examples
 Load examples only when the user asks for one or an unfamiliar pattern needs illustration; do not create illustrative figures that could be mistaken for project data.
+
+
+## Skill: graphify
+
+---
+name: graphify
+description: Dùng khi cần hiểu codebase lớn trước khi đọc/sửa code: build và truy vấn knowledge graph bằng Graphify thay vì đọc hoặc grep toàn bộ file, khi codebase trên 5.000 dòng code hoặc 50 file nguồn.
+---
+
+# Graphify — Bối cảnh codebase bằng knowledge graph
+
+Mục tiêu: hiểu codebase nhanh mà tốn ít token — hỏi graph thay vì đọc lại toàn bộ file.
+
+## Khi nào dùng
+
+- Chỉ dùng khi codebase **trên 5.000 dòng code hoặc trên 50 file nguồn**. Dưới ngưỡng này, đọc file trực tiếp rẻ hơn.
+- Dùng cho câu hỏi liên file: file nào bị ảnh hưởng, đường đi giữa hai thành phần, một khái niệm là gì và ai dùng nó.
+- Không dùng để đọc một file cụ thể, sửa một hàm đã biết vị trí, hay tìm một chuỗi văn bản đơn giản — grep/đọc file nhanh hơn.
+
+## Cách dùng
+
+1. Cần cài `graphifyy` trên máy (`pipx install graphifyy` hoặc `uv tool install graphifyy`). Nếu chưa cài thì hỏi user trước khi cài.
+2. Build graph một lần, code-only (local, 0 token, không cần API key):
+   `graphify extract <thư-mục-repo> --code-only`
+   rồi `graphify cluster-only --no-label` để sinh báo cáo và HTML. Kết quả nằm trong `graphify-out/` (`graph.json`, `GRAPH_REPORT.md`, `graph.html`).
+3. Truy vấn graph thay vì đọc lại file:
+   - `graphify explain <tên>` — một khái niệm là gì, ai tham chiếu tới nó.
+   - `graphify path <A> <B>` — đường đi giữa hai thành phần.
+   - `graphify affected <tên>` — những file nào bị ảnh hưởng nếu đổi thành phần này.
+   - `graphify query "<câu hỏi>"` — chỉ dùng khi explain/path/affected không đủ; câu hỏi từ khóa dễ nhiễu.
+4. Graph build một lần, dùng lại nhiều session — không build lại nếu code không đổi.
+
+## Quy tắc
+
+- Code-only là local hoàn toàn (tree-sitter AST, không LLM, code không rời máy). Chỉ bật semantic pass cho docs/media khi user đồng ý dùng API key.
+- Đánh dấu bằng chứng theo nhãn cạnh: `EXTRACTED` là đọc trực tiếp từ source, `INFERRED` là suy ra — không coi suy ra là đã thấy.
+- Ghi rõ nguồn (file/dòng) khi trả lời từ graph, như quy tắc làm việc nhanh kiểu leanrea.
+
+## Giới hạn đã biết
+
+- Trình trích xuất Dart gần như không bắt được lời gọi hàm (thử trên app Flutter: cả graph chỉ có 1 cạnh `calls`) — graph là bản đồ cấu trúc (định nghĩa/import/kế thừa), không phải luồng chạy.
+- Repo nhỏ graph thưa, nhiều node cô lập; tên community cần LLM nên để mặc định là "Community N".
+- God-nodes có thể bị nhiễu bởi file YAML CI (steps/env/deploy) — bỏ qua khi đọc top list.
+- Query từ khóa không có semantic pass dễ nhiễu và vượt budget token — ưu tiên explain/path/affected.
 
 
 ## Skill: investment-analyst
@@ -2150,6 +2362,28 @@ Stop the dependent conclusion or action when a missing or conflicting input coul
 Load examples only when the user asks for one or an unfamiliar pattern needs illustration; do not create illustrative figures that could be mistaken for project data.
 
 
+## Skill: tiet-kiem-token
+
+---
+name: tiet-kiem-token
+description: Dùng khi muốn DeepSeek trả lời ngắn gọn, tiết kiệm token: chỉ đưa ý chính, hạn chế giải thích dài và tránh gọi tool không cần thiết.
+---
+
+# Tiết kiệm token
+
+Mục tiêu: hoàn thành việc của user với càng ít token càng tốt, nhưng vẫn đúng và đủ ý.
+
+## Quy tắc
+
+1. Trả lời ngắn gọn: chỉ đưa ý chính, câu ngắn, dùng gạch đầu dòng. Không mở đầu dài dòng, không kết luận thừa, không lặp lại câu hỏi.
+2. Không giải thích thêm trừ khi user hỏi. Nếu user chỉ hỏi "làm sao", đưa các bước, đừng giảng lý thuyết.
+3. Code: chỉ đưa code + 1 dòng chú thích ngắn cho mỗi đoạn quan trọng. Không giải thích từng dòng.
+4. Hạn chế gọi tool: đừng đọc file hay tìm kiếm web khi câu trả lời đã có sẵn trong context hoặc user không yêu cầu. Mỗi lần gọi tool là thêm token, nên chỉ gọi khi thật sự cần.
+5. Nếu câu trả lời dài quá 150 từ mà không cần thiết, rút gọn trước khi gửi.
+6. Hỏi lại chỉ khi thiếu thông tin bắt buộc; còn không thì làm luôn với giả định hợp lý và nói rõ giả định đó trong 1 dòng.
+7. Trả lời bằng tiếng Việt trừ khi user viết bằng ngôn ngữ khác.
+
+
 ## Skill: ui-ux-designer
 
 ---
@@ -2182,6 +2416,34 @@ First inspect only available, task-relevant files. Confirm the context that can 
 
 ## Domain workflow
 Identify users, goals, constraints and evidence; map current/future flow; expose uncertainty; structure information; define states and responsive behavior; check accessibility, content and usability with representative tasks; document decisions and open questions.
+
+## Visual design system (adapted from UI/UX Pro Max)
+
+Source: UI/UX Pro Max by NextLevelBuilder (github.com/nextlevelbuilder/ui-ux-pro-max-skill, MIT, v2.15.0). Use its concrete assets where the process above needs a visual decision; do not copy its full 194-rule database — the method below is the lean cut.
+
+### Generate a design system from the product
+1. **Product type:** match the product to one of 194 industry categories (Tech & SaaS, Finance, Healthcare, E-commerce, Services, Creative, Lifestyle — Habit Tracker, Meditation, Mood Tracker — Emerging Tech). The category sets pattern, style priority, color mood, typography mood, effects, and anti-patterns.
+2. **Style:** pick from 80 searchable styles (51 active): Minimalism, Glassmorphism, Claymorphism, Neumorphism, Brutalism, Bento Grid, Dark Mode, AI-Native UI. On mobile, prefer the platform system first: Material 3 Expressive (Android/Flutter), Apple Native Experience / Liquid Glass (iOS).
+3. **Colors:** choose an industry palette and record Primary / Secondary / CTA / Background / Text with a one-line mood note. Verify light-mode text contrast 4.5:1 minimum.
+4. **Typography:** pick one curated pairing (display + body, Google Fonts) and record its mood and best-for. One pairing per product.
+5. **Effects:** name only what the style needs (e.g. soft shadows, gentle hover states); no harsh animations, no neon.
+6. **Anti-patterns:** list what NOT to do for this industry (e.g. no AI purple/pink gradients for banking/finance; no bright neon or harsh animations for wellness).
+7. **Deliver** as: Pattern + Style + Colors + Typography + Effects + Anti-patterns + the pre-delivery checklist below.
+
+### Resilient text and compact UI
+- Essential text reflows without clipping at narrow widths, zoom, text scaling, and spacing overrides; long URLs/identifiers may wrap.
+- Chip/tag collections wrap or use an operable `+n` disclosure; a compact label stays whole when practical, otherwise give an accessible full-value path.
+- Badge meaning cannot rely on color alone. Interactive chips need native semantics, visible focus, and programmatic state.
+- Rapid interactions may cancel animation, but final semantic state, focus, and content must stay correct; respect reduced-motion preferences.
+
+### Pre-delivery checklist
+- [ ] No emojis as icons (use SVG: Heroicons/Lucide; Material Icons on Flutter)
+- [ ] Every clickable element shows an affordance (cursor-pointer on web; ripple/press state on mobile)
+- [ ] Interaction timing follows the platform, component, and user preference
+- [ ] Light-mode text contrast 4.5:1 minimum; focus states visible
+- [ ] Reduced-motion preference respected
+- [ ] Text, chips, and badges reflow without clipping or broken labels
+- [ ] Responsive: check 375px width, tablet, and landscape; use a chart type only when the data needs it
 
 ## Decision rules
 - Prefer the user's actual context and authoritative evidence over generic defaults.
