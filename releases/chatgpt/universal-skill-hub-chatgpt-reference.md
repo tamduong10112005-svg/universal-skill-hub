@@ -1,4 +1,4 @@
-# Universal Skill Hub 2.1.0 — ChatGPT Project reference
+# Universal Skill Hub 2.1.0 - ChatGPT Project reference
 
 Upload this Markdown file as the Project knowledge source. Keep Project instructions in a separate instruction field.
 
