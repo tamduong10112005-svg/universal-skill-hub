@@ -14,7 +14,7 @@ description) is always visible; the skill body loads on demand.
    (Windows: `C:\Users\<you>\.dsh\skills\`). Each skill is one folder with a
    `SKILL.md` file, for example `~/.dsh/skills/flutter-developer/SKILL.md`.
 4. For DeepSeek-TUI instead, copy into `~/.deepseek/skills/`.
-5. Reload Harness and run `/skills` to list the 37 installed skills.
+5. Reload Harness and run `/skills` to list the 38 installed skills.
 6. Try one: `/flutter-developer`, then describe your task.
 7. Optional but recommended: paste `WORKING_RULES.md` into Harness Custom
    instructions (Settings, `dsh-custom-instructions` plugin) so the Hub rules

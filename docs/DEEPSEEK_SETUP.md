@@ -1,7 +1,7 @@
 # Set up the Hub in DeepSeek Harness and DeepSeek-TUI
 
 DeepSeek Harness is the official open-source DeepSeek agent. It reads Agent
-Skills from skill folders; the Hub ships 37 skills (36 Hub skills plus
+Skills from skill folders; the Hub ships 38 skills (37 Hub skills plus
 `tiet-kiem-token`) in the same `SKILL.md` format used by the rest of the
 repository. No Codex or ChatGPT setup is involved.
 
@@ -35,7 +35,7 @@ repository. No Codex or ChatGPT setup is involved.
    On Windows the global Harness folder is `C:\Users\<you>\.dsh\skills\`.
    Each skill is one folder with a `SKILL.md` file, for example
    `~/.dsh/skills/flutter-developer/SKILL.md`.
-3. Reload Harness and run `/skills` to confirm 37 skills are listed.
+3. Reload Harness and run `/skills` to confirm 38 skills are listed.
 4. Invoke a skill by name, for example `/flutter-developer` or
    `/power-protection-engineer`, then describe the task. Harness can also pick
    a skill itself from the catalog descriptions.

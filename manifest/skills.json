@@ -54,6 +54,12 @@
     "category": "engineering"
   },
   {
+    "name": "graphify",
+    "title": "Graphify",
+    "description": "Build and query a codebase knowledge graph with Graphify instead of reading or grepping all files, for codebases over 5,000 lines of code or 50 source files.",
+    "category": "engineering"
+  },
+  {
     "name": "plc-automation-engineer",
     "title": "PLC Automation Engineer",
     "description": "Design and troubleshoot PLC logic, HMI, I/O, interlocks, and sequences for Siemens and Mitsubishi systems.",
