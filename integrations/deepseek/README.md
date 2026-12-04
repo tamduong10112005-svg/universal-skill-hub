@@ -1,7 +1,7 @@
 # DeepSeek integration
 
 DeepSeek Harness and DeepSeek-TUI read Agent Skills from skill folders. The Hub
-ships the same 38 skills as the rest of the repository; no Codex or ChatGPT
+ships the same 39 skills as the rest of the repository; no Codex or ChatGPT
 setup is involved.
 
 - Harness (global): copy `skills/` into `~/.dsh/skills/`

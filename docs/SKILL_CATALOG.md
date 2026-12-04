@@ -10,6 +10,7 @@
 - `ui-ux-designer` — Research user needs and design accessible, usable flows, responsive layouts, and consistent design systems.
 - `code-reviewer` — Review code for correctness, security, architecture, performance, maintainability, and regression risk.
 - `graphify` — Build and query a codebase knowledge graph with Graphify instead of reading or grepping all files, for codebases over 5,000 lines of code or 50 source files.
+- `cli-hub-meta-skill` — Discover agent-native CLIs for professional software (CLI-Hub); find and install the right CLI for a task instead of driving a GUI.
 - `plc-automation-engineer` — Design and troubleshoot PLC logic, HMI, I/O, interlocks, and sequences for Siemens and Mitsubishi systems.
 - `electrical-power-engineer` — Analyze and document electrical distribution, loading, transformers, cables, voltage drop, short circuit and grounding.
 - `autocad-assistant` — Help create, inspect, automate, organize, and plot DWG/DXF engineering drawings.

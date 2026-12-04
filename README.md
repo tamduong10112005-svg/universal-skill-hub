@@ -16,9 +16,9 @@ Third-party dependencies, libraries, assets, and other materials remain subject 
 
 ## Universal Skill Hub 2.1.0
 
-> **Universal Skill Hub** là bộ 38 Agent Skill giúp Codex, DeepSeek Harness và ChatGPT Projects hỗ trợ công việc theo từng chuyên môn. Hub chọn skill phù hợp theo yêu cầu, chỉ nạp tài liệu liên quan và hướng dẫn cách phân tích, tạo đầu ra, kiểm tra kết quả. Skill cung cấp phương pháp làm việc; dữ liệu và tài liệu của dự án vẫn do người dùng cung cấp.
+> **Universal Skill Hub** là bộ 39 Agent Skill giúp Codex, DeepSeek Harness và ChatGPT Projects hỗ trợ công việc theo từng chuyên môn. Hub chọn skill phù hợp theo yêu cầu, chỉ nạp tài liệu liên quan và hướng dẫn cách phân tích, tạo đầu ra, kiểm tra kết quả. Skill cung cấp phương pháp làm việc; dữ liệu và tài liệu của dự án vẫn do người dùng cung cấp.
 
-**Trang cài đặt:** [tamduong10112005-svg.github.io/universal-skill-hub](https://tamduong10112005-svg.github.io/universal-skill-hub/) · [Catalog đầy đủ](docs/SKILL_CATALOG.md)
+**Trang cài đặt:** [tamduong10112005-svg.github.io/universal-skill-hub](https://tamduong10112005-svg.github.io/universal-skill-hub/) · [Catalog đầy đủ](docs/SKILL_CATALOG.md) · [Hướng dẫn skill cli-hub-meta-skill (Codex, DeepSeek, Dola)](docs/CLI_HUB_META_SKILL.md)
 
 ## Các việc Hub có thể hỗ trợ
 
@@ -72,7 +72,7 @@ Third-party dependencies, libraries, assets, and other materials remain subject 
 
 ## Hỗ trợ dùng chung
 
-Ngoài 38 skill, Hub có tài liệu tham chiếu dùng chọn lọc về an toàn kỹ thuật; kiến trúc phần mềm và rà soát thay đổi; kiểm thử; quy ước mô hình tài chính; phân tích quyết định; nghiên cứu và bằng chứng; tự động hóa; thuật ngữ; và ranh giới giữa skill với knowledge base.
+Ngoài 39 skill, Hub có tài liệu tham chiếu dùng chọn lọc về an toàn kỹ thuật; kiến trúc phần mềm và rà soát thay đổi; kiểm thử; quy ước mô hình tài chính; phân tích quyết định; nghiên cứu và bằng chứng; tự động hóa; thuật ngữ; và ranh giới giữa skill với knowledge base.
 
 Hub hướng dẫn cách chọn skill và cấu trúc công việc, đồng thời có kịch bản kiểm tra cấu trúc, tham chiếu, mẫu thông tin xác thực và định tuyến từ khóa. Các kiểm tra này không chứng minh độ đúng của mọi kết luận chuyên môn hoặc độ chính xác định tuyến của mô hình.
 
@@ -95,7 +95,7 @@ Có thể cài trực tiếp từ bản repo đã tải bằng pwsh -File script
 
 1. Mở [trang cài đặt](https://tamduong10112005-svg.github.io/universal-skill-hub/) và tải Hub (file ZIP) hoặc chạy `git clone https://github.com/tamduong10112005-svg/universal-skill-hub.git`.
 2. Chép toàn bộ thư mục con trong `skills/` vào `~/.dsh/skills/` (Windows: `C:\Users\<tên-bạn>\.dsh\skills\`). Với DeepSeek-TUI, chép vào `~/.deepseek/skills/`.
-3. Chạy `npx @deepseek-ai/dsh web` để mở Harness, tải lại rồi gõ `/skills` để kiểm tra 38 skill; gọi skill bằng tên, ví dụ `/flutter-developer`. Xem [hướng dẫn DeepSeek](docs/DEEPSEEK_SETUP.md).
+3. Chạy `npx @deepseek-ai/dsh web` để mở Harness, tải lại rồi gõ `/skills` để kiểm tra 39 skill; gọi skill bằng tên, ví dụ `/flutter-developer`. Xem [hướng dẫn DeepSeek](docs/DEEPSEEK_SETUP.md).
 
 ### ChatGPT Projects
 
@@ -115,7 +115,7 @@ Khi Hub thay đổi, cần cập nhật skill cục bộ hoặc tạo lại tài
 
 ## Nội dung repository
 
-- skills/ — 38 skill chuyên môn, điều phối và tiết kiệm token.
+- skills/ — 39 skill chuyên môn, điều phối và tiết kiệm token.
 - shared/ — tài liệu tham chiếu dùng chung, được nạp có chọn lọc.
 - integrations/ — hướng dẫn cho Codex, DeepSeek và ChatGPT Projects.
 - scripts/ — cài đặt, cập nhật, gỡ cài, đồng bộ, sao lưu/khôi phục, xuất tài liệu ChatGPT và kiểm tra.

@@ -26,3 +26,13 @@ For each external component or copied/adapted material, record:
 5. Repository paths and release artifacts containing the material.
 
 Do not apply the repository's PolyForm license to third-party materials. Preserve their original licenses and notices.
+
+## Registered external materials
+
+### cli-hub-meta-skill (HKUDS/CLI-Anything)
+
+1. Name and version: `cli-hub-meta-skill`, from HKUDS/CLI-Anything v2.15.0 (checked 2026-12-04), https://github.com/HKUDS/CLI-Anything.
+2. Author/copyright holder: NextLevelBuilder (HKUDS/CLI-Anything).
+3. License: Apache License 2.0.
+4. Attribution: source and license noted in `skills/cli-hub-meta-skill/SKILL.md`; upstream repository linked in the skill and in `docs/CLI_HUB_META_SKILL.md`.
+5. Repository paths: `skills/cli-hub-meta-skill/SKILL.md`; documented in `docs/CLI_HUB_META_SKILL.md`.
